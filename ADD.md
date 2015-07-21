@@ -11,10 +11,13 @@ Targets people who bike
 - Google Maps
 
 ### Screens: 
-The initial screen has three buttons - one to find a bike rack, another to add a bike rack, and a settings button. The screen to find a bike rack will have a map with pins where the bike racks are. The screen to add a bike rack will have an option to add a title or take a picture of the bike rack.
+Initial screen will have a map with markers where bike racks are located. There will be a button to go to a screen to add a bike rack, where a user can add a title or image to the bike rack they are adding. Each marker will have an info view where the image, title, and upvotes/downvotes of the bike rack are shown.
 
 ### Views, View Controllers, Classes:
+- View/View controller with map
+- View/View controller to add bike rack
 
+- Class BikeRack
 
 # Experience
 A user cannot find a bike rack close to his destination. He opens the app, presses the button to find a bike rack, and the app shows him the location of bike racks near him. 
